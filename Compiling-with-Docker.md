@@ -13,7 +13,7 @@ Open your favorite terminal and execute the code below:<br>
 
 #### 4. Run Project
 If everything is correct on docker build, execute this code on terminal:<br>
-`$ docker run rev3884`
+`$ docker run --rm -d -p 7171:7171/tcp -p 7172:7172/tcp rev3884:latest`
 
 #### 5. References
 [Docker Documentation](https://docs.docker.com/)
