@@ -49,5 +49,3 @@ cd vcpkg
 <p>To start compiling <strong>press F7</strong>.</p>
 </li>
 </ol>
-
-        </div>
