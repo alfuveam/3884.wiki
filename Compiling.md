@@ -2,4 +2,6 @@ The Forgotten Server can be compiled on a variety of operating systems. Currentl
 
 * [Compiling on Linux](https://github.com/aspiraboo/3884/wiki/Compiling-on-Linux)
 * [Compiling on Windows (vcpkg)](https://github.com/aspiraboo/3884/wiki/Compiling-on-Windows-(vcpkg))
+
+To Docker, read instructions below:
 * [Compiling with Docker](https://github.com/aspiraboo/3884/wiki/Compiling-with-Docker)
